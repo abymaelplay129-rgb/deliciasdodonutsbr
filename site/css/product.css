@@ -1,0 +1,121 @@
+/* Estilos comuns para páginas de produto */
+.specifications {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+}
+
+.specifications-title {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.specifications-content ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.specifications-content li {
+  margin-bottom: 5px;
+}
+
+.precoPromocao {
+  color: red !important;
+}
+
+/* Campo de observação padrão */
+label[for="observacao"],
+label + .observacao {
+  display: block;
+}
+
+label + .observacao {
+  width: 100%;
+  box-sizing: border-box;
+  border: 2px solid #e6e6e6;
+  border-radius: 28px;
+  padding: 12px 16px;
+  outline: none;
+  transition: border-color .2s ease;
+}
+
+.observacao::placeholder {
+  color: #c9c9c9;
+}
+
+.observacao:focus {
+  border-color: #cdd6cf;
+}
+
+/* Contador 0/140 alinhado à direita */
+input.observacao + em {
+  display: block;
+  text-align: right;
+  font-size: 12px;
+  color: #6b7280; /* cinza */
+  margin-top: 4px;
+}
+
+/* Rodapé do produto: preço + botão */
+div.info3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0 8px;
+  border-top: 1px solid #eeeeee;
+}
+
+#precoProduto {
+  font-weight: 700;
+  color: #1f8f3e; /* verde */
+  font-size: 20px;
+}
+
+.btn.adicionarProduto {
+  background: #1f8f3e !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter .2s ease, transform .02s ease;
+}
+
+.btn.adicionarProduto:hover {
+  filter: brightness(1.05);
+}
+
+.btn.adicionarProduto:active {
+  transform: translateY(1px);
+}
+
+/* Mobile: fixar rodapé (preço + botão) no fundo da tela */
+@media (max-width: 640px) {
+  .containerFinalizar {
+    /* espaço para não ficar coberto pelo footer fixo */
+    padding-bottom: 96px;
+  }
+
+  div.info3 {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px 16px;
+    background: #ffffff;
+    box-shadow: 0 -6px 18px rgba(0,0,0,0.08);
+    z-index: 1000;
+  }
+
+  #precoProduto {
+    font-size: 18px;
+  }
+
+  .btn.adicionarProduto {
+    padding: 12px 16px;
+    white-space: nowrap;
+  }
+}

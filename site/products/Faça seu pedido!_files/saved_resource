@@ -1,0 +1,1470 @@
+<html>
+  <head>
+    <!-- <script>
+  window.onload = function () {
+      var links = document.getElementsByTagName("a");
+      for (var i = 0, n = links.length; i < n; i++) {
+          var href = links[i].href.trim() +
+                  (links[i].href.indexOf("?") > 0 ? '&' : '?') +
+                  document.location.search.replace('?', '').toString();
+          links[i].href = href;
+      }
+  }
+</script> -->
+
+<script
+  src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+  data-utmify-prevent-xcod-sck
+  data-utmify-prevent-subids
+  async
+  defer
+></script>
+
+ 
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "&lt;script&gt;");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=&lt;script&gt;&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "  window.pixelId = &#34;68801f17476e76e28785fd0a&#34;;");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=  window.pixelId = &#34;68801f17476e76e28785fd0a&#34;;&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "  var a = document.createElement(&#34;script&#34;);");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=  var a = document.createElement(&#34;script&#34;);&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "  a.setAttribute(&#34;async&#34;, &#34;&#34;);");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=  a.setAttribute(&#34;async&#34;, &#34;&#34;);&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "  a.setAttribute(&#34;defer&#34;, &#34;&#34;);");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=  a.setAttribute(&#34;defer&#34;, &#34;&#34;);&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "  a.setAttribute(&#34;src&#34;, &#34;https://cdn.utmify.com.br/scripts/pixel/pixel.js&#34;);");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=  a.setAttribute(&#34;src&#34;, &#34;https://cdn.utmify.com.br/scripts/pixel/pixel.js&#34;);&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "  document.head.appendChild(a);");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=  document.head.appendChild(a);&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  
+<!-- Meta Pixel Code -->
+<script>
+  !(function (f, b, e, v, n, t, s) {
+    if (f.fbq) return;
+    n = f.fbq = function () {
+      n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+    };
+    if (!f._fbq) f._fbq = n;
+    n.push = n;
+    n.loaded = !0;
+    n.version = "2.0";
+    n.queue = [];
+    t = b.createElement(e);
+    t.async = !0;
+    t.src = v;
+    s = b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t, s);
+  })(
+    window,
+    document,
+    "script",
+    "https://connect.facebook.net/en_US/fbevents.js"
+  );
+  fbq("init", "&lt;/script&gt;");
+  fbq("track", "PageView");
+</script>
+<noscript
+  ><img
+    height="1"
+    width="1"
+    style="display: none"
+    src="https://www.facebook.com/tr?id=&lt;/script&gt;&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+ 
+<script>
+  window.pixelId = "";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
+ 
+<script>
+  window.googlePixelId = "&lt;script&gt;   window.googlePixelId = &#34;688b29291d7a6f9cc6325afd&#34;;   var a = document.createElement(&#34;script&#34;);   a.setAttribute(&#34;async&#34;, &#34;&#34;);   a.setAttribute(&#34;defer&#34;, &#34;&#34;);   a.setAttribute(&#34;src&#34;, &#34;https://cdn.utmify.com.br/scripts/pixel/pixel-google.js&#34;);   document.head.appendChild(a); &lt;/script&gt;";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute(
+    "src",
+    "https://cdn.utmify.com.br/scripts/pixel/pixel-google.js"
+  );
+  document.head.appendChild(a);
+</script>
+  
+
+ <script>
+  window.pixelId = "68801f17476e76e28785fd0a";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
+
+<style>body { .btn { background-color: #077C22 !important; } }</style>
+ 
+
+<script>
+  let params = {
+    src: "",
+    sck: "",
+    utm_source: "",
+    utm_campaign: "",
+    utm_medium: "",
+    utm_content: "",
+    utm_term: "",
+    gclid: "",
+    fbclid: "",
+  };
+
+  for (let key in params) {
+    const url_params = new URLSearchParams(window.location.search);
+    const get_param = url_params.get(key);
+
+    if (typeof get_param == "string") {
+      if (get_param.length > 0) {
+        params[key] = get_param;
+      }
+    }
+  }
+
+  localStorage.setItem("tracking_data", JSON.stringify(params));
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", async function () {
+    console.log(1)
+    async function sendRequestToAPI({ endpoint, method, body }) {
+      console.log({
+        endpoint,method,body
+      })
+      try {
+      const response = await fetch(endpoint, {
+        method,
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: body != null ? JSON.stringify(body) : null,
+      });
+
+      const data = await response.json();
+
+      return {
+        error: false,
+        success: true,
+        result: data,
+      };
+    } catch (error) {
+      console.log({
+        error
+      })
+      return {
+        error: true,
+        success: false,
+        result: error,
+      };
+    }
+
+    }
+
+    let user_id;
+
+    if (localStorage.getItem("lead_user_id")) {
+      user_id = localStorage.getItem("lead_user_id");
+    } else {
+      user_id = `${Math.floor(Math.random() * 99999)}-${Math.floor(
+        Math.random() * 99999
+      )}`;
+      localStorage.setItem("lead_user_id", user_id);
+    }
+
+
+    try {
+      await sendRequestToAPI({
+        endpoint: "/api/shop/6859c7f5cca9634b9a152f6d/active-users/new-user",
+        method: "POST",
+        body: { user_id, href: window.location.href },
+      });
+
+      setInterval(async () => {
+        await sendRequestToAPI({
+          endpoint: "/api/shop/6859c7f5cca9634b9a152f6d/active-users/update-user",
+          method: "POST",
+          body: { user_id, href: window.location.href },
+        });
+      }, 10000);
+
+      window.addEventListener("pagehide", () => {
+        const body = JSON.stringify({
+          user_id, href: window.location.href
+        });
+
+        const blob = new Blob([body], {
+          type: "application/json",
+        });
+
+        navigator.sendBeacon(
+          `/api/shop/6859c7f5cca9634b9a152f6d/blob/active-users/end-user`,
+          blob
+        );
+      });
+    } catch (error) {
+      console.log(error);
+    }
+  });
+</script>
+
+
+
+
+  
+
+    <style>
+      body {
+        background-color: #ffffff !important;
+      }
+    </style>
+
+  
+    <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+    <!-- /Added by HTTrack -->
+    <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+
+    <meta name="google" content="notranslate" />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="shortcut icon"
+      type="image/jpg"
+      href="https://raw.githubusercontent.com/Leticiabatista01/imgs/refs/heads/main/LOGO%20DONUTS.png"
+    />
+    <title>Faça seu pedido!</title>
+    <link type="text/css" href="/css/delivry.css" rel="stylesheet" />
+    <style type="text/css">
+      h1,
+      h2 {
+        color: #d234a5;
+      }
+
+      header#topo .cover {
+        background-color: #d234a5;
+      }
+
+      header#topo .info h1 {
+        color: #d234a5;
+      }
+
+      header#topo .info .icones a {
+        color: #d234a5;
+        border-color: #d234a5;
+      }
+
+      header#topo .cover .logo {
+        background: #d234a5;
+      }
+
+      header#topo #menuCategorias {
+        background: #d234a5;
+      }
+
+      header#topo .categorias a {
+        border-top-color: #d234a5;
+      }
+
+      footer {
+        background: #d234a5;
+      }
+
+      footer#carrinho .container .icone span {
+        color: #d234a5;
+      }
+
+      .btn,
+      a.voltar,
+      .btnSair,
+      .btnFidelidade,
+      .btnGoogle,
+      .btnEmail,
+      .btnSemCadastro {
+        background: #d234a5;
+      }
+
+      .qtdeProduto i:hover {
+        color: #d234a5;
+      }
+
+      .lista .item .col .nomeProduto {
+        color: #d234a5;
+      }
+
+      main#lista .produtos .item a:hover {
+        border: 2px solid #d234a5;
+      }
+
+      #pedido .entrega .radio label input[type="radio"]:checked,
+      #pedido .entrega .radio label:hover {
+        background: #d234a5;
+      }
+
+      #pedido .pagamentos input[type="radio"]:checked + label::before,
+      #detalhesProduto
+        .info2
+        .opcoes
+        input[type="checkbox"]:checked
+        + label::before,
+      #pedido .trocarPontos input[type="checkbox"]:checked + label::before {
+        background-color: #d234a5;
+        border: 2px solid #d234a5;
+      }
+
+      .selecionado {
+        border: 2px solid #d234a5;
+      }
+
+      #meuCarrinho button.fechar,
+      #rastreamento .registro span.passou {
+        background: #d234a5;
+      }
+
+      span.estoque i {
+        color: #d234a5;
+      }
+    </style>
+    <meta name="theme-color" content="#d234a5" />
+    <meta name="apple-mobile-web-app-capacity" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar"
+      content="#d234a5"
+    />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="#d234a5"
+    />
+    <meta name="apple-mobile-web-app-title" content="Casa Do Donuts" />
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+  </head>
+
+  <body>
+    <div id="opacidade" class="fechar"></div>
+    <div>
+      <div class="container containerFinalizar">
+        <a class="voltar" href="/shop/6859c7f5cca9634b9a152f6d" title="Voltar"
+          ><i class="fa-solid fa-chevron-left"></i> VOLTAR</a
+        >
+        <div id="detalhesProduto">
+          <div class="info1" style="flex-direction: column;">
+            <div class="somarAoPreco" style="display: none">s</div>
+            <div class="fotoProduto">
+              <figure>
+                <img
+                  src="https://i.postimg.cc/Fs0vHpBz/Compre-6-e-Leve-8-Donuts-2-Cappucino-gelado.webp"
+                  width="300px"
+                  height="300px"
+                  id="main_image"
+                />
+              </figure>
+            </div>
+              
+
+            <script>
+              function setViewImage(url) {
+                document.getElementById("main_image").setAttribute("src", url);
+              }
+            </script>
+
+            <div class="descricao">
+              <h3>Compre 6 e Leve 8 Donuts + 2 Cappucino gelado</h3>
+              <!-- <span class="detalhe">
+						</span> -->
+            
+            
+              <br />
+
+                <div>
+                  de
+                  <span class="precoPromocao"
+                    >R$ 84,00</span
+                  >
+                  por
+                </div>
+
+              
+
+              <span class="preco">
+                R$ 42,90<span style="display: none"
+                  >42.9</span
+                >
+              </span>
+              <span class="estoque"
+                ><i class="fa-solid fa-circle-down"></i> apenas
+                <span id="disponiveis">...</span> disponíveis</span
+              >
+              <span></span>
+
+              <script>
+                const disponiveis = document.getElementById("disponiveis");
+                const rand = Math.floor(Math.random() * 80) + 7;
+                const id = "Compre 6 e Leve 8 Donuts + 2 Cappucino gelado";
+
+                if (localStorage.getItem(id)) {
+                  disponiveis.innerHTML = localStorage.getItem(id);
+                } else {
+                  disponiveis.innerHTML = rand;
+                  localStorage.setItem(id, rand);
+                }
+              </script>
+            </div>
+          </div>
+
+          
+          <div class="specifications">
+            <div class="specifications-title">
+              <h3>Descrição</h3>
+            </div>
+            <div class="specifications-content">
+              <p>Na compra de 6 donuts grandes, o 2 são <strong>por nossa conta!</strong> 🎁<br> <br> 👇 Escolha seus <strong>6 donuts favoritos</strong> e, pra garantir os 2 gratuitos, é só <strong>descer até a seção Donuts Grátis</strong>!</p>
+            </div>
+          </div>
+           
+
+          <style>
+            .specifications {
+              margin-top: 20px;
+              padding: 10px;
+              background-color: #f9f9f9;
+              border-radius: 5px;
+              border-radius: 10px;
+            }
+
+            .specifications-title {
+              font-size: 1.2em;
+              margin-bottom: 10px;
+            }
+
+            .specifications-content ul {
+              list-style-type: none;
+              padding-left: 0;
+            }
+
+            .specifications-content li {
+              margin-bottom: 5px;
+            }
+          </style>
+
+          <div class="info2">
+            
+            
+
+              
+                
+
+                <div id="complementos-gratis" class="tipo" data-id="15313" data-calculo="n" data-minimo="0" data-maximo="3" data-opcional="n">
+                  <div class="topo">
+                    <div>
+                      <h3>Quais serão os sabores dos seus donuts?:</h3>
+                      <span class="detalhe">
+                        Escolha até 3 opções </span>
+                    </div>
+                    <div class="col2">
+                      <span class="escolhidos"><span>0</span>/3</span>
+                      <i style="display: inline" data-fa-i2svg=""><svg class="svg-inline--fa fa-circle-check" style="display: inline" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M0 256C0 114.6 114.6 0 256 0C397.4 0 512 114.6 512 256C512 397.4 397.4 512 256 512C114.6 512 0 397.4 0 256zM371.8 211.8C382.7 200.9 382.7 183.1 371.8 172.2C360.9 161.3 343.1 161.3 332.2 172.2L224 280.4L179.8 236.2C168.9 225.3 151.1 225.3 140.2 236.2C129.3 247.1 129.3 264.9 140.2 275.8L204.2 339.8C215.1 350.7 232.9 350.7 243.8 339.8L371.8 211.8z"></path></svg></i>
+                    </div>
+                  </div>
+                 
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts do Amor</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Kinder Bueno</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Pistache</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Kit Kat</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ferrero Rocher</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts M&amp;m</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ninho</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ninho c/ Nutella</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Oreo</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ouro Branco</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ovomaltine</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Homer c/ Nutella</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Brigadeiro c/ Brigadeiro</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+                 
+                </div>
+
+              
+                
+
+                <div id="complementos-gratis" class="tipo" data-id="15313" data-calculo="n" data-minimo="0" data-maximo="1" data-opcional="n">
+                  <div class="topo">
+                    <div>
+                      <h3>Escolha o seu donuts grátis:</h3>
+                      <span class="detalhe">
+                        Escolha até 1 opção </span>
+                    </div>
+                    <div class="col2">
+                      <span class="escolhidos"><span>0</span>/1</span>
+                      <i style="display: inline" data-fa-i2svg=""><svg class="svg-inline--fa fa-circle-check" style="display: inline" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="circle-check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M0 256C0 114.6 114.6 0 256 0C397.4 0 512 114.6 512 256C512 397.4 397.4 512 256 512C114.6 512 0 397.4 0 256zM371.8 211.8C382.7 200.9 382.7 183.1 371.8 172.2C360.9 161.3 343.1 161.3 332.2 172.2L224 280.4L179.8 236.2C168.9 225.3 151.1 225.3 140.2 236.2C129.3 247.1 129.3 264.9 140.2 275.8L204.2 339.8C215.1 350.7 232.9 350.7 243.8 339.8L371.8 211.8z"></path></svg></i>
+                    </div>
+                  </div>
+                 
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts do Amor</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Kinder Bueno</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Pistache</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Kit Kat</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ferrero Rocher</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts M&amp;m</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ninho</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ninho c/ Nutella</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Oreo</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ouro Branco</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Ovomaltine</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Homer c/ Nutella</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+
+                    <div class="opcoes" data-id="118806">
+                      <div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+                        <span class="nome" style="">
+                          <b>Donuts Brigadeiro c/ Brigadeiro</b>
+                          <span class="detalheOpcao" style="padding-right:10px"></span>
+                          <span class="preco"><span style="display:none;">0.00</span></span>
+                        </span>
+                        <div class="qtdeProdutoOpcao">
+                          <button class="removerQtdeOpcao" aria-label="Remover" id="a01129e4-d33d-b453-507a-e87b537a4a0a"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-minus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="minus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M400 288h-352c-17.69 0-32-14.32-32-32.01s14.31-31.99 32-31.99h352c17.69 0 32 14.3 32 31.99S417.7 288 400 288z"></path></svg></i></button>
+                          <input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled="" id="7618120d-33d0-3b20-63e1-47a0b9fc359c">
+                          <button class="adicionarQtdeOpcao" aria-label="Adicionar" id="a739605c-9bfa-1088-ecba-3f8ed2e52bfa"><i data-fa-i2svg=""><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M432 256c0 17.69-14.33 32.01-32 32.01H256v144c0 17.69-14.33 31.99-32 31.99s-32-14.3-32-31.99v-144H48c-17.67 0-32-14.32-32-32.01s14.33-31.99 32-31.99H192v-144c0-17.69 14.33-32.01 32-32.01s32 14.32 32 32.01v144h144C417.7 224 432 238.3 432 256z"></path></svg></i></button>
+                        </div>
+                      </div>
+                    </div>
+
+                  
+                 
+                </div>
+
+              
+
+            
+
+              
+
+            <style>
+              .precoPromocao {
+                color: red !important;
+              }
+            </style>
+
+            <!-- <div id="turbine-seu-acai" class="tipo" data-id="15314" data-calculo="n" data-minimo="0"
+						data-maximo="0" data-opcional="n">
+						<div class="topo">
+							<div>
+								<h3>Turbine Seu Açaí:</h3>
+								<span class="detalhe">
+								</span>
+							</div>
+							<div class="col2">
+								<i class="fa-solid fa-circle-check" style="display: inline"></i>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118834">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Abacaxi</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">0.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118840">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Amendoim</b>
+									<span class="detalheOpcao" style="padding-right:10px">20 gramas</span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118835">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Banana</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118828">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Baton Branco</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118829">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Baton Preto</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118824">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Bis Branco</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118825">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Bis Preto</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118841">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Chocobol</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+						<div class="opcoes" data-id="118843">
+							<div class="desc" style="width: 100%; flex-direction: row; align-items: center;">
+								<span class="nome" style="">
+									<b>Coco</b>
+									<span class="detalheOpcao" style="padding-right:10px"></span>
+									<span class="preco">+ R$ 2,00<span style="display:none;">2.00</span></span>
+								</span>
+								<div class="qtdeProdutoOpcao">
+									<button class="removerQtdeOpcao" aria-label="Remover"><i
+											class="fa-solid fa-minus"></i></button>
+									<input class="qtdeOpcao" type="text" value="0" min="0" size="3" disabled>
+									<button class="adicionarQtdeOpcao" aria-label="Adicionar"><i
+											class="fa-solid fa-plus"></i></button>
+								</div>
+							</div>
+						</div>
+					</div> -->
+            <div class="overlay"></div>
+            <div class="imagem-ampliada">
+              <img src="#" alt="" />
+              <button class="fechar"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <label>Adicionar algum detalhe?</label>
+            <input
+              class="observacao"
+              type="text"
+              name="observacao"
+              placeholder="Escreva o detalhe aqui..."
+              maxlength="140"
+            />
+            <em><span>0</span>/140</em>
+          </div>
+          <div class="info3">
+            <input
+              id="idProduto"
+              type="hidden"
+              name="idProduto"
+              value="12111"
+            />
+            <!--<div class="qtdeProduto" style="display:none">-->
+            <div class="qtdeProduto" style="display: none">
+              <button class="removerQtde" aria-label="Remover">
+                <i class="fa-solid fa-minus"></i>
+              </button>
+              <input
+                class="qtde"
+                type="text"
+                value="1"
+                min="1"
+                max="86"
+                size="3"
+                disabled=""
+              />
+              <button class="adicionarQtde" aria-label="Adicionar">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+            <div id="precoProduto">
+              R$ 42,90
+            </div>
+            <span class="precoProduto" style="display: none">14.00</span>
+            <button class="btn adicionarProduto" onclick="finalizar()">
+              Adicionar ao carrinho
+            </button>
+            <a
+              href=""
+              id="finalizarPedido"
+              style="display: none"
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript" src="/js/jquery.js"></script>
+    <script type="text/javascript" src="/js/deliveryProduto.js"></script>
+
+    <script
+      src="/js/all.js"
+      data-auto-replace-svg="nest"
+      defer=""
+      type="text/javascript"
+    ></script>
+    <script type="text/javascript" src="/js/jquery-mask.js" defer=""></script>
+
+    <script
+      src="/js/sweetalert.min.js"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <script>
+      function finalizar() {
+        // Swal.fire({
+        // 	title: "Deseja que seu pedido seja enviado agora?",
+        // 	showDenyButton: true,
+        // 	showCancelButton: false,
+        // 	allowOutsideClick: false,
+        // 	icon: 'question',
+        // 	confirmButtonText: "Sim, por favor!",
+        // 	confirmButtonColor: "green",
+        // 	denyButtonText: `Não, quero agendar a entrega!`,
+        // 	focusConfirm: true,
+        // }).then((result) => {
+        // 	if (result.isConfirmed) {
+        // 		location.href = $('a#finalizarPedido').attr('href');
+        // 	} else if (result.isDenied) {
+        // 		Swal.fire({
+        // 			title: "Selecione o dia e a hora, por gentileza!",
+        // 			text: 'Deixe seu pedido agendado e receba na hora combinada.',
+        // 			confirmButtonText: "Agendar pedido!",
+        // 			confirmButtonColor: "green",
+        // 			showCancelButton: false,
+        // 			allowOutsideClick: false,
+        // 			input: "datetime-local",
+        // 		}).then((result) => {
+        // 			location.href = $('a#finalizarPedido').attr('href');
+        // 		});
+        // 	}
+        // });
+
+        window.location.href =
+          "/shop/6859c7f5cca9634b9a152f6d/cart/add/6872bb0ce0e80eef9e894c94" +
+          window.location.search;
+      }
+    </script>
+
+    <style>
+      figure img {
+        object-fit: contain !important;
+      }
+    </style>
+  </body>
+</html>
